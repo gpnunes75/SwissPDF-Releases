@@ -1,0 +1,28 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>SwissPDF</title>
+        <item>
+            <title>1.0.14</title>
+            <pubDate>Mon, 07 Dec 2026 12:31:46 -0300</pubDate>
+            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+            <sparkle:version>158</sparkle:version>
+            <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<pre>Esta versão não possui assinatura Developer ID nem notarização da Apple. Na instalação manual, o macOS pode exigir autorização em Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim. Autorize apenas o download obtido da página oficial do SwissPDF no Gumroad.
+
+# SwissPDF 1.0.14
+
+A edição do Gumroad passou a verificar e instalar correções da série 1 pelo menu SwissPDF ou pelos Ajustes. Você pode adiar a atualização ou revisar os PDFs abertos antes de instalar e reabrir. A primeira instalação desta versão é feita pela biblioteca do Gumroad.
+
+Ao abrir o SwissPDF pela primeira vez, digite a chave do recibo ou escolha Comprar licença no Gumroad. Os PDFs abertos pelo Finder aguardam a ativação. Se este Mac já estiver ativado, o comprovante válido também permite trabalhar offline.
+</pre>]]></description>
+            <enclosure url="https://licenca.pereiranunes.com/updates/SwissPDF-1.0.14-158-arm64.zip" length="225061969" type="application/octet-stream" sparkle:edSignature="mSSYD1+5ZZonGqBpiP9E99Y6pLUqzMbEKpNzZirSpSboIPx+4IqRiczfYnrU3dsIwE+GdHyLk6os1oRhvGGwAw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: KoBtzmj7IoxA3uTSHaFoZ/eChqdf1Y3iQOkJTQeK78Efn4r//mKPBUSQ76rGC4oe/WtPI9ztwLkmfFwd2JmwBQ==
+length: 2089
+-->
